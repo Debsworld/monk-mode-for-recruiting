@@ -1,0 +1,14 @@
+monk-mode-for-recruiting/
+├── public/
+│   ├── audio/
+│   │   ├── reflect.mp3
+│   │   ├── release.mp3
+│   │   ├── silence.mp3
+│   ├── favicon.ico
+├── src/
+│   ├── App.jsx
+│   ├── main.jsx
+│   ├── index.css
+├── package.json
+├── vite.config.js
+├── README.md
